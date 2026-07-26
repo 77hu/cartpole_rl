@@ -1,0 +1,20 @@
+# 基于强化学习的自平衡小车仿真控制 - 依赖包列表
+# 安装命令：pip install -r requirements.txt
+
+# 核心强化学习与仿真
+gymnasium==0.29.1          # OpenAI Gym 的新版本（CartPole 环境）
+torch>=2.0.0               # PyTorch（深度神经网络框架）
+
+# 科学计算
+numpy>=1.24.0              # 数组运算
+scipy>=1.10.0              # 求解黎卡提方程（LQR 控制器）
+
+# 数据可视化
+matplotlib>=3.7.0          # 绘图
+
+# 答辩展示界面
+gradio>=4.0.0              # Web 可视化界面（运行 app.py 需要）
+pandas>=2.0.0              # 数据表格处理（界面中展示结果表格需要）
+
+# 可选（加速训练，非必须）
+# torch-cuda                # CUDA GPU 加速（需要 NVIDIA 显卡）

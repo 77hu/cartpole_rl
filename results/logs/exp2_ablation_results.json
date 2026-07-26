@@ -1,0 +1,32 @@
+{
+  "PER_DQN(完整版)": {
+    "mean_reward": 17.53,
+    "std_reward": 9.074640488746649,
+    "success_rate": 0.0,
+    "convergence_episode": -1
+  },
+  "w/o PER(均匀采样)": {
+    "mean_reward": 11.05,
+    "std_reward": 1.4097872179871687,
+    "success_rate": 0.0,
+    "convergence_episode": -1
+  },
+  "Low-α(0.3)": {
+    "mean_reward": 26.2,
+    "std_reward": 17.98165732072547,
+    "success_rate": 0.0,
+    "convergence_episode": -1
+  },
+  "High-α(0.9)": {
+    "mean_reward": 10.5,
+    "std_reward": 0.8660254037844386,
+    "success_rate": 0.0,
+    "convergence_episode": -1
+  },
+  "No-β退火": {
+    "mean_reward": 23.76,
+    "std_reward": 5.968450385150236,
+    "success_rate": 0.0,
+    "convergence_episode": -1
+  }
+}

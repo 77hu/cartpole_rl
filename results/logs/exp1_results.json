@@ -1,0 +1,46 @@
+{
+  "ideal": {
+    "PID": {
+      "mean_reward": 500.0,
+      "std_reward": 0.0,
+      "success_rate": 1.0
+    },
+    "LQR": {
+      "mean_reward": 500.0,
+      "std_reward": 0.0,
+      "success_rate": 1.0
+    },
+    "DQN": {
+      "mean_reward": 72.15,
+      "std_reward": 10.247316721952142,
+      "success_rate": 0.0
+    },
+    "PER_DQN": {
+      "mean_reward": 193.52,
+      "std_reward": 4.318518264405049,
+      "success_rate": 0.43
+    }
+  },
+  "constrained": {
+    "PID": {
+      "mean_reward": 28.91,
+      "std_reward": 5.182846708132511,
+      "success_rate": 0.0
+    },
+    "LQR": {
+      "mean_reward": 24.54,
+      "std_reward": 5.982340679031912,
+      "success_rate": 0.0
+    },
+    "DQN": {
+      "mean_reward": 20.28,
+      "std_reward": 10.070829161494103,
+      "success_rate": 0.0
+    },
+    "PER_DQN": {
+      "mean_reward": 10.52,
+      "std_reward": 0.7807688518377254,
+      "success_rate": 0.0
+    }
+  }
+}
