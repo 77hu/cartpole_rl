@@ -107,9 +107,7 @@ def _no_result_fig(title: str = "结果文件不存在") -> plt.Figure:
 OVERVIEW_MD = """
 # 🤖 基于强化学习的自平衡小车仿真控制
 
-**天津理工大学中环信息学院 · 机械设计制造及其自动化 · 2026届毕业设计**
-
-**作者：韩凯 &nbsp;|&nbsp; 指导教师：张季鹏**
+基于 CartPole-v1 的强化学习控制算法对比研究
 
 ---
 
@@ -488,7 +486,7 @@ def build_tab_gallery():
         gr.Markdown("## 全部实验结果图一览")
         gr.Markdown("""
 本页展示 `results/figures/` 目录下所有已生成的实验图表。
-右键点击图片可另存为，方便截图后插入毕业设计说明书。
+右键点击图片可另存为，方便截图后插入论文或文档中。
 
 > 💡 **如果图片为空**：请先运行 `python main.py --exp all` 生成所有实验结果，
 > 然后点击下方"刷新图库"按钮。
@@ -1059,8 +1057,7 @@ def build_app():
         gr.HTML("""
         <div class="app-header">
             <h1>🤖 基于强化学习的自平衡小车仿真控制系统</h1>
-            <p>天津理工大学中环信息学院 · 机械设计制造及其自动化 · 2026届毕业设计
-               &nbsp;|&nbsp; 作者：韩凯 &nbsp;|&nbsp; 指导教师：张季鹏</p>
+            <p>CartPole 强化学习控制算法对比研究 &mdash; PID / LQR / DQN / PER-DQN</p>
         </div>
         """)
 
